@@ -1,0 +1,143 @@
+/* Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Navbar */
+.navbar {
+    background: #0f172a;
+    padding: 18px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 21px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.brand-icon {
+    background: #2563eb;
+    padding: 9px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.brand-highlight {
+    color: #60a5fa;
+    margin-left: 5px;
+}
+
+/* User Profile */
+.nav-user {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #2563eb;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.user-details strong {
+    color: white;
+    font-size: 14px;
+}
+
+.welcome-text {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Logout */
+.logout-btn {
+    background: #334155;
+    color: white;
+    border: 1px solid #475569;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+    border-color: #dc2626;
+}
+
+/* Main Content */
+.main-content {
+    padding-top: 35px;
+    padding-bottom: 50px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .container {
+        width: 94%;
+    }
+
+    .nav-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-user {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .brand {
+        font-size: 17px;
+    }
+}
